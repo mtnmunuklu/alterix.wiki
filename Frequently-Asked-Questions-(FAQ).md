@@ -46,7 +46,7 @@ A: We welcome contributions to Alterix! If you would like to contribute to the p
 4. Push your changes to your forked repository.
 5. Submit a pull request from your branch to the main Alterix repository.
 
-For more details, please refer to our [Contributing Guidelines](./CONTRIBUTING.md).
+For more details, please refer to our [Contributing Guidelines](https://github.com/mtnmunuklu/alterix/blob/main/CONTRIBUTING.md).
 
 ### Q: Where can I find more information about Sigma?
 
