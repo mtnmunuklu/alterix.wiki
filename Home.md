@@ -9,7 +9,7 @@ This wiki serves as a comprehensive resource for Alterix, an open-source tool fo
 - [Usage Examples](Usage-Examples.md)
 - [Troubleshooting](Troubleshooting.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
-- [Frequently Asked Questions](Frequently Asked Questions)
+- [Frequently Asked Questions](FAQ.md)
 - [Resources](Resources.md)
 
 ## Getting Started
