@@ -1,5 +1,3 @@
-# Contributing Guidelines
-
 Thank you for considering contributing to our project! We appreciate your interest and support. By contributing to this project, you agree to follow these guidelines to ensure a positive and inclusive community.
 
 ## Table of Contents
