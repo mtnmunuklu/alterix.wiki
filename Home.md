@@ -4,13 +4,13 @@ This wiki serves as a comprehensive resource for Alterix, an open-source tool fo
 
 ## Table of Contents
 
-- [Getting Started](Getting-Started.md)
-- [Installation Guide](Installation-Guide.md)
-- [Usage Examples](Usage-Examples.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Getting Started](Getting-Started)
+- [Installation Guide](Installation-Guide)
+- [Usage Examples](Usage-Examples)
+- [Troubleshooting](Troubleshooting)
 - [Contributing Guidelines](Contributing-Guidelines)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
-- [Resources](Resources.md)
+- [Resources](Resources)
 
 ## Getting Started
 
