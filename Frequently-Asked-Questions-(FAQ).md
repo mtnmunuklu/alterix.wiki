@@ -37,16 +37,16 @@ A: To compile Alterix from source, follow the steps below:
 
 A: Alterix is licensed under the MIT License. See [LICENSE](LICENSE) for the full text of the license.
 
-### Q: How can I contribute to Alterix?
+**Q: How can I contribute to Alterix?**
+A: We welcome contributions to Alterix! If you would like to contribute to the project, please follow these steps:
 
-A: Contributions to Alterix are welcome and encouraged! To contribute to the project, please follow these steps:
-1. Fork the repository.
+1. Fork the Alterix repository on GitHub.
 2. Create a new branch for your changes.
-3. Make your changes and commit them.
-4. Push your changes to your fork.
-5. Submit a pull request.
+3. Make your changes and commit them to your branch.
+4. Push your changes to your forked repository.
+5. Submit a pull request from your branch to the main Alterix repository.
 
-Please make sure your code follows the Go code style guidelines and includes appropriate tests.
+For more details, please refer to our [Contributing Guidelines](CONTRIBUTING.md).
 
 ### Q: Where can I find more information about Sigma?
 
