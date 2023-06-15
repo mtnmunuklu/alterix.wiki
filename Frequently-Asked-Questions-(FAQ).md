@@ -37,7 +37,8 @@ A: To compile Alterix from source, follow the steps below:
 
 A: Alterix is licensed under the MIT License. See [LICENSE](LICENSE) for the full text of the license.
 
-**Q: How can I contribute to Alterix?**
+### Q: How can I contribute to Alterix?
+
 A: We welcome contributions to Alterix! If you would like to contribute to the project, please follow these steps:
 
 1. Fork the Alterix repository on GitHub.
@@ -55,3 +56,9 @@ A: More information about Sigma can be found on the official Sigma GitHub reposi
 ### Q: Who can I contact for support or inquiries?
 
 A: For support or inquiries, you can contact the project maintainer at [mtnmunuklu@gmail.com](mailto:mtnmunuklu@gmail.com).
+
+### Q: Can I use Alterix in my commercial projects?
+A: Alterix is licensed under the MIT License, which allows you to use, modify, and distribute it, including for commercial purposes. However, we recommend reviewing the license file (LICENSE) for full details and legal considerations.
+
+### Q: How frequently is Alterix updated?
+A: The frequency of updates may vary depending on the project's development cycle and community contributions. It is recommended to regularly check the project's GitHub repository for the latest updates and releases.
