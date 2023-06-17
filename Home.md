@@ -1,5 +1,3 @@
-# Welcome to the Alterix Wiki!
-
 This wiki serves as a comprehensive resource for Alterix, an open-source tool for converting Sigma rules to different SIEM query languages. Here you will find detailed documentation, guides, and additional information to help you get started with Alterix and make the most of its capabilities.
 
 ## Table of Contents
