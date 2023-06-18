@@ -12,7 +12,7 @@ Thank you for considering contributing to our project! We appreciate your intere
 
 ### Code of Conduct
 
-Please review our [Code of Conduct](CODE_OF_CONDUCT.md) to understand the behavior we expect from our contributors.
+Please review our [Code of Conduct](https://github.com/mtnmunuklu/alterix/tree/main/CODE_OF_CONDUCT.md) to understand the behavior we expect from our contributors.
 
 ### How Can I Contribute?
 
