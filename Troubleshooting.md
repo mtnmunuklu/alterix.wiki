@@ -1,5 +1,3 @@
-## Troubleshooting
-
 If you encounter any issues or errors while using Alterix, you can try the following troubleshooting steps to resolve them:
 
 ### 1. Check Dependencies
