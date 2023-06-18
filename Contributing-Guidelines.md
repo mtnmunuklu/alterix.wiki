@@ -1,6 +1,6 @@
 Thank you for considering contributing to our project! We appreciate your interest and support. By contributing to this project, you agree to follow these guidelines to ensure a positive and inclusive community.
 
-## Table of Contents
+### Table of Contents
 
 - [Code of Conduct](#code-of-conduct)
 - [How Can I Contribute?](#how-can-i-contribute)
@@ -10,11 +10,11 @@ Thank you for considering contributing to our project! We appreciate your intere
 - [Community and Communication](#community-and-communication)
 - [License](#license)
 
-## Code of Conduct
+### Code of Conduct
 
 Please review our [Code of Conduct](CODE_OF_CONDUCT.md) to understand the behavior we expect from our contributors.
 
-## How Can I Contribute?
+### How Can I Contribute?
 
 There are several ways you can contribute to this project:
 
@@ -24,7 +24,7 @@ There are several ways you can contribute to this project:
 
 We appreciate all contributions, big or small!
 
-## Getting Started
+### Getting Started
 
 To get started with contributing, follow these steps:
 
@@ -38,7 +38,7 @@ To get started with contributing, follow these steps:
 
 If you need any help or have questions, feel free to reach out to us through the issue tracker or other communication channels.
 
-## Submitting Contributions
+### Submitting Contributions
 
 When submitting your contributions, please follow these guidelines:
 
@@ -49,7 +49,7 @@ When submitting your contributions, please follow these guidelines:
 - Test your changes thoroughly before submitting them.
 - Respond to any feedback or questions promptly and respectfully.
 
-## Styleguides
+### Styleguides
 
 - Follow the existing code style and formatting conventions.
 - Maintain consistency with the rest of the project.
@@ -65,7 +65,7 @@ We welcome and encourage open and respectful communication within our community.
 - Avoid personal attacks or harassment.
 - Respect the project maintainers and other contributors.
 
-## License
+### License
 
 By contributing to this project, you agree to license your contributions under the [LICENSE](LICENSE) of the project.
 
