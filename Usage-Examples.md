@@ -59,6 +59,6 @@ Here are a few examples to demonstrate the usage of Alterix:
 After setting up the Docker image and container using the provided setup script, you can execute the Alterix command within the Docker container using docker exec. Here's the command:
 
    ```shell
-   docker exec alterix-container ./alterix -filepath /rules -config /config/crypttech_config.yml -json -output /output
+   docker exec alterix ./alterix -filepath /rules -config /config/crypttech_config.yml -json -output /output
    ```
 Replace /rules with the path to your Sigma rules, and /config with the path to your crypttech_config.yml file.
