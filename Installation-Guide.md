@@ -1,4 +1,6 @@
-Alterix can be installed on your system by following these steps:
+Alterix can be installed on your system using either the normal installation or the Docker installation. Please follow the appropriate steps based on your preference:
+
+## Normal Installation
 
 1. **Download**: Visit the [GitHub releases page](https://github.com/mtnmunuklu/alterix/releases) for Alterix.
 
@@ -19,5 +21,26 @@ Alterix can be installed on your system by following these steps:
    alterix --help
 
 If the installation was successful, the command will display the help message for Alterix.
+
+## Docker Installation
+
+You can also use Docker to run Alterix in a containerized environment. This method is useful if you don't want to install Alterix directly on your system or if you prefer a more isolated and portable approach.
+
+Here's how to set up Alterix using Docker:
+
+1. **Clone the Repository**: If you haven't done so already, clone the Alterix repository to your local machine:
+
+   ```shell
+   git clone https://github.com/mtnmunuklu/alterix.git
+
+2. **Navigate to Docker Directory**: Go to the docker directory inside the cloned repository:
+   ```shell
+   cd docker
+
+3. **Build Docker Image and Start Container**: Use the setup script to build the Docker image named alterix-image:
+   ```shell
+   ./setup_docker_alterix.sh
+   ```
+   This script will handle the building of the Docker image and starting the container for you.
 
 Congratulations! You have successfully installed Alterix on your system. Now you can proceed to the [Usage](Usage-Examples) section to learn how to use Alterix.
