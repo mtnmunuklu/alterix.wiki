@@ -1,6 +1,6 @@
 Alterix can be installed on your system using either the normal installation or the Docker installation. Please follow the appropriate steps based on your preference:
 
-## Normal Installation
+### Normal Installation
 
 1. **Download**: Visit the [GitHub releases page](https://github.com/mtnmunuklu/alterix/releases) for Alterix.
 
@@ -22,7 +22,7 @@ Alterix can be installed on your system using either the normal installation or 
 
 If the installation was successful, the command will display the help message for Alterix.
 
-## Docker Installation
+### Docker Installation
 
 You can also use Docker to run Alterix in a containerized environment. This method is useful if you don't want to install Alterix directly on your system or if you prefer a more isolated and portable approach.
 
