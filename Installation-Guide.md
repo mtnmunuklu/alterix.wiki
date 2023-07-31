@@ -35,7 +35,7 @@ Here's how to set up Alterix using Docker:
 
 2. **Navigate to Docker Directory**: Go to the docker directory inside the cloned repository:
    ```shell
-   cd docker
+   cd tools
 
 3. **Build Docker Image and Start Container**: Use the setup script to build the Docker image named alterix-image:
    ```shell
