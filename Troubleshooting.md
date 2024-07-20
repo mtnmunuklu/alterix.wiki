@@ -2,11 +2,15 @@ If you encounter any issues or errors while using Alterix, you can try the follo
 
 ### 1. Check Dependencies
 
-Make sure you have all the necessary dependencies installed on your system. This includes Go, which is required to build and run Alterix. Refer to the [Installation](#installation) section for more details on installing Go.
+Make sure you have all the necessary dependencies installed on your system. This includes Go, which is required to build and run Alterix. Refer to the [Installation Guide](#installation-guide) section for more details on installing Go.
 
 ### 2. Verify File Paths
 
-Double-check the file paths you provide to Alterix. Ensure that the Sigma rules file (`-filepath`) and the configuration file (`-config`) are valid and accessible.
+Double-check the file paths you provide to Alterix. Ensure that:
+- For Sigma rules, the file path specified with the `-filepath` flag is correct.
+- For YARA rules, the file path specified with the `-filepath` flag is correct.
+- For IOC data, the file path specified with the `-filepath` flag is correct.
+- The configuration file specified with the `-config` flag is valid and accessible.
 
 ### 3. Review Error Messages
 
