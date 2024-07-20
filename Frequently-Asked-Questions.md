@@ -1,16 +1,34 @@
 ### Q: How can I use Alterix?
 
-A: To use Alterix, follow these steps:
-- Obtain Sigma rules and a configuration file for CRYPTTECH's SIEM product.
-- Use the following command to convert Sigma rules to the query language of CRYPTTECH's SIEM product:
-  
-  ```alterix -filepath <path-to-rules> -config <path-to-config> [-json] [-output <output-directory>]```
+A: To use Alterix:
 
-- The `filepath` flag specifies the location of the Sigma rules. This can be a file or directory path.
-- The `config` flag specifies the location of the configuration file for CRYPTTECH's SIEM product.
-- The `json` flag indicates that the output should be in JSON format.
-- The `output` flag specifies the directory where the output files should be written.
-- If the `json` flag is provided, Alterix will convert the Sigma rules to JSON format. If the `output` flag is provided, Alterix will save the output files to the specified directory. If neither flag is provided, the output will be displayed in the console.
+1. **Obtain Rules and Configuration**:
+   - For Sigma rules: [Sigma GitHub repository](https://github.com/Neo23x0/sigma/tree/master/rules).
+   - For YARA rules: Obtain from your sources.
+   - For IOC data: Obtain the relevant IOC files.
+   - Configuration file for CRYPTTECH's SIEM product.
+
+2. **Convert Rules and IOC Data**:
+   - **Sigma**:
+     ```shell
+     alterix -sigma -filepath <path-to-sigma-rules> -config <path-to-config> [-json] [-output <output-directory>]
+     ```
+   - **YARA**:
+     ```shell
+     alterix -yara -filepath <path-to-yara-rules> -config <path-to-config> [-json] [-output <output-directory>]
+     ```
+   - **IOC**:
+     ```shell
+     alterix -ioc -filepath <path-to-ioc-data> -config <path-to-config> [-json] [-output <output-directory>]
+     ```
+
+3. **Review Output**:
+   - Use `-json` for JSON format.
+   - Use `-output` to specify the output directory.
+   - If no flags are provided, output will be shown in the console.
+
+This process converts Sigma rules, YARA rules, and IOC data to CRYPTTECH's SIEM query language.
+
 
 ### Q: How can I compile Alterix from source?
 
