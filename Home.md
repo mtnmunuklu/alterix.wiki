@@ -1,5 +1,5 @@
 # Welcome to the Alterix Wiki!
-This wiki serves as a comprehensive resource for Alterix, an open-source tool for converting Sigma and YARA rules to different SIEM query languages. Here you will find detailed documentation, guides, and additional information to help you get started with Alterix and make the most of its capabilities.
+This wiki serves as a comprehensive resource for Alterix, an open-source tool for converting Sigma, YARA rules, and IOC data to Crypttech's query language. Here you will find detailed documentation, guides, and additional information to help you get started with Alterix and make the most of its capabilities.
 
 ## Table of Contents
 
@@ -21,7 +21,7 @@ The installation guide provides detailed instructions on how to install Alterix 
 
 ## Usage Examples
 
-The usage examples section showcases various practical examples of using Alterix to convert Sigma and YARA rules. Each example demonstrates the conversion process for a specific SIEM query language, highlighting the necessary command-line arguments and output formats. By exploring these examples, you can quickly grasp the capabilities of Alterix and adapt it to your specific use cases.
+The usage examples section showcases various practical examples of using Alterix to convert Sigma, YARA rules, and IOC data to Crypttech's query language. Each example demonstrates the conversion process for a specific SIEM query language, highlighting the necessary command-line arguments and output formats. By exploring these examples, you can quickly grasp the capabilities of Alterix and adapt it to your specific use cases.
 
 ## Troubleshooting
 
